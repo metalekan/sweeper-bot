@@ -1,0 +1,43 @@
+{
+  "name": "multi-chain-sweeper",
+  "version": "1.0.0",
+  "description": "Multi-chain EVM sweeper bot for automated fund recovery",
+  "main": "sweeper.js",
+  "type": "module",
+  "scripts": {
+    "start": "node sweeper.js",
+    "check-balances": "node sweeper.js --check-balances",
+    "health-check": "node sweeper.js --health-check",
+    "manual-sweep": "node sweeper.js --manual-sweep",
+    "help": "node sweeper.js --help"
+  },
+  "keywords": [
+    "ethereum",
+    "blockchain",
+    "sweeper",
+    "multi-chain",
+    "evm",
+    "defi",
+    "crypto"
+  ],
+  "author": "metalekan",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^5.7.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/metalekan/multi-chain-sweeper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/metalekan/multi-chain-sweeper/issues"
+  },
+  "homepage": "https://github.com/metalekan/multi-chain-sweeper#readme"
+}
